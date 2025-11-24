@@ -10,16 +10,16 @@ Each step below explains what your code accomplished and why it was necessary.
 
 1. Creating the SQLite Database:
    
-Importing the SQLite module:
+A.Importing the SQLite module:
 
 You began by importing the sqlite3 module, which allows Python to communicate with SQLite databases.
 
-Creating a database connection:
+B.Creating a database connection:
 
 You created a connection to a database file named sales.db.
 If the file did not exist, SQLite automatically created it.
 
- Creating a cursor
+ C.Creating a cursor
 
 You created a cursor object.
 A cursor is used to execute SQL commands inside the database.
